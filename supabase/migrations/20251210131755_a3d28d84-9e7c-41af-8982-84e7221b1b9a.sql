@@ -1,4 +1,3 @@
--- Inserir role de admin para suporteagrilink@gmail.com
-INSERT INTO public.user_roles (user_id, role) 
-VALUES ('eb918895-0477-4bba-b0b7-b12f23e15f9a', 'admin') 
-ON CONFLICT (user_id, role) DO NOTHING;
+-- Administrative account grants are environment-specific data.
+-- Do not assign privileged roles by hard-coded UUID or email during schema replay.
+-- Provision support/root administrators through the audited operational bootstrap process.
